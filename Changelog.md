@@ -16,6 +16,7 @@ International Trading Update and release of Trader Lite
 
 ### Pirates 
 * Disabled until a better option can be added, please vote on the forum post here: https://forum.paradoxplaza.com/forum/index.php?threads/mod-civilian-trade-celestial-workings.966806/    
+
 ### Plans for next update
 * Re-add pirates in a more engaging manner (see forum ^ )
 * Add pirate attacks on international fleets
