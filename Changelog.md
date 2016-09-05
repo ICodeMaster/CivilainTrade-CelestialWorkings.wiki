@@ -1,4 +1,30 @@
 # Changelog
+## Version 0.5
+International Trading Update and release of Trader Lite
+### Trader-Lite
+* Simulated trading fleets that are 100% event only
+* Functions similar to normal, but with a %chance at a lose
+* Feature in beta, may break keep backups  
+
+### International Trading
+* Added international trading!
+* International Caravans spawn from tier 4 & 5 ports and move to other countries tier 4 & 5 ports
+* Must not be at war to use International Trading
+* Gives 250 energy and 350 minerals to recipient, 350 energy and 500 minerals to the origin country
+* 3 Options to support international trading
+* Total of 10 trips to and from the spaceport  
+
+### Pirates 
+* Disabled until a better option can be added, please vote on the forum post here: https://forum.paradoxplaza.com/forum/index.php?threads/mod-civilian-trade-celestial-workings.966806/
+### Plans for next update
+* Re-add pirates in a more engaging manner (see forum ^ )
+* Add pirate attacks on international fleets
+* Find a way to add international trading conflicts/being able to destroy enemy traders
+* Addition of charter fleets to bring supplies to colonies  
+
+
+---
+
 
 ## Version 0
 Initial release of Celestial Workings - Trading.
